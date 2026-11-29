@@ -14,9 +14,6 @@ public class Demo2 {
             }
         });
 
-       /*1:-Thread t1 = new Thread(() -> box.producer(10));*/
-        //create a consumer thread
-        /*2:-Thread t2 = new Thread(() -> box.consumer(10));*/
         Thread t2 = new Thread(() -> {
             //create a loop to consume values
             for (int i = 1; i <= 20; i++) {
