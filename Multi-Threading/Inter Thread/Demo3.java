@@ -10,8 +10,8 @@ public class Demo3 {
                 try {
                     Thread.sleep(100); // Sleep for 1 second before producing the next item
                     box.producer(i);
-             
-                  } catch (Exception e) {}
+                } catch (Exception e) {}
+               
             }
         });
 
